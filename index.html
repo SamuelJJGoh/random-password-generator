@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>My website</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div id="header">
+        <h3>Welcome to the password generator!</h1>
+    </div>
+
+    <div id="settings">
+        <p>Below are a few options you can select for the password you want to generate : </p>
+
+        <input type="number" value="5" min="0" id="passwordLength">
+        <label>Password Length</label><br>
+        
+        <input type="checkbox" id="includeLowercase">
+        <label for="includeLowercase">Include Lowercase</label><br>
+
+        <input type="checkbox" id="includeUppercase">
+        <label for="includeUppercase">Include Uppercase</label><br>
+
+        <input type="checkbox" id="includeNumbers">
+        <label for="includeNumbers">Include Numbers</label><br>
+
+        <input type="checkbox" id="includeSymbols">
+        <label for="includeSymbols">Include Symbols</label><br>
+
+        <button type="button" onclick="generatePassword()">Generate Password</button><br>
+    </div>
+
+    <div id="result">
+        <label>The password that was generated is :</label>
+        <span id="password"></span>
+    </div>
+
+    <script src="index.js"></script>
+</body>
+</html>

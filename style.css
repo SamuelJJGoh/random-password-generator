@@ -1,0 +1,57 @@
+body{
+    text-align: center;
+    background-color: blanchedalmond;
+    font-family: monospace;
+}
+
+#header{
+    font-weight: bold;
+}
+#settings{
+    margin: 10px;
+    padding: 10px;
+}
+
+#passwordLength{
+    text-align: center;
+    font-size: 1rem;
+    width: 40px;
+}
+
+button{
+    border-radius: 5px;
+    border: none;
+    background-color: rgb(170, 41, 32);
+    color: white;
+    cursor: pointer;
+    margin: 30px;
+    width: 200px;
+    padding: 10px;
+    font-size: 1rem;
+    font-family: monospace
+}
+
+button:hover{
+    background-color: rgb(223, 82, 82);
+}
+
+button:active{
+    background-color: rgb(211, 99, 99);
+}
+
+#result{
+    font-weight: bold;
+}
+
+#password{
+    display: inline-block;
+    margin-top: 10px;
+    padding: 8px 12px;
+    border: 2px solid #8d0d1c;   
+    border-radius: 6px;
+    background-color: #d14b4e;    
+    font-family: monospace;     
+    font-size: 1.2rem;
+    font-weight: normal;
+    color: white;
+}
